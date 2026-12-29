@@ -1,0 +1,25 @@
+{
+  "object": "home.dock",
+  "props": {
+    "fill": "@bg_alt",
+    "gradient": {
+      "stops": [
+        {
+          "color": "#3B82F61A",
+          "position": 0.0
+        },
+        {
+          "color": "#E040FB12",
+          "position": 1.0
+        }
+      ]
+    },
+    "corner": 12,
+    "borderColor": "@primary",
+    "borderAlpha": 0.8,
+    "borderWidth": 1.4,
+    "blur": 0,
+    "padding": 10,
+    "iconSize": 34
+  }
+}

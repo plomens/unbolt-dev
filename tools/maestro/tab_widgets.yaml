@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Widgets destination: dual page (Unbolt Widget | App Widgets) with the device
+# diagnostics widget card above the studio.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Suite Icon Designer"
+    timeout: 15000
+- runFlow:
+    when:
+      visible: "Skip"
+    commands:
+      - tapOn: "Skip"
+- tapOn:
+    text: "Widgets"
+    retryTapIfNoChange: true
+- assertVisible: "Device diagnostics"
+- assertVisible: "App Widgets"

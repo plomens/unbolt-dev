@@ -1,0 +1,48 @@
+{
+  "schema": "ubpack/1",
+  "id": "com.unbolt.pack.forge-ember",
+  "name": "Forge Ember",
+  "version": "1.0.0",
+  "author": "Unbolt Inc.",
+  "description": "Warm forge light across every surface: copper-orange primary, ember-red secondary, 18 dp corners and a spring that lands hard.",
+  "license": "GPL-3.0-or-later",
+  "created": "2026-11-30T00:00:00Z",
+  "mode": "dark",
+  "hosts": [
+    {
+      "id": "polyqon-app"
+    },
+    {
+      "id": "polyqon-module"
+    },
+    {
+      "id": "unbolt-hub"
+    },
+    {
+      "id": "unbolt-manager"
+    },
+    {
+      "id": "unbolt-home"
+    }
+  ],
+  "objects": [
+    "polyqon.app.card",
+    "polyqon.sysui.statusbar.clock",
+    "hub.tool_card",
+    "manager.screen_card",
+    "manager.action_tile",
+    "home.dock",
+    "home.appicon"
+  ],
+  "assets": {
+    "files": []
+  },
+  "tags": [
+    "ember",
+    "warm",
+    "forge",
+    "bold"
+  ],
+  "homepage": "https://www.getyahrootback.com/design-packs/",
+  "preview": "preview.png"
+}

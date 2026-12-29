@@ -1,0 +1,23 @@
+{
+  "object": "polyqon.sysui.statusbar.clock",
+  "props": {
+    "font": "mono",
+    "fontSize": 13,
+    "fontWeight": 800,
+    "letterSpacing": 2.0,
+    "textGradient": {
+      "stops": [
+        {
+          "color": "#00E5FF",
+          "position": 0.0
+        },
+        {
+          "color": "#FF3DF5",
+          "position": 1.0
+        }
+      ]
+    },
+    "gradientAngle": 0,
+    "tint": "@text"
+  }
+}

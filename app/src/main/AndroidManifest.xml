@@ -1,0 +1,136 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
+    <queries>
+        <package android:name="com.google.android.apps.bard" />
+        <package android:name="com.google.android.apps.docs" />
+        <package android:name="com.termux" />
+            <package android:name="com.polyqon.app" />
+        <package android:name="com.unbolt.home" />
+        <package android:name="com.unbolt.hub" />
+        <package android:name="com.unbolt.manager" />
+        <package android:name="com.unbolt.dev" />
+        <package android:name="com.unbolt.debug" />
+        <!-- Removing QUERY_ALL_PACKAGES means every package Dev asks the system about
+             must be declared here, or getPackageInfo throws and the UI claims the app
+             is missing (Packs said "Unpaq: not installed" while it was installed,
+             2026-12-12). -->
+        <package android:name="com.unbolt.unpaq" />
+        <package android:name="com.unbolt.torque" />
+        <package android:name="com.polyqon.app.theme" />
+        <package android:name="com.unbolt.polyqon" />
+        <package android:name="com.google.android.googlequicksearchbox" />
+            <package android:name="com.polyqon.xposed" />
+    </queries>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+        <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+        <application
+        android:name=".UnboltDevApp"
+        android:label="Unbolt Dev"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:theme="@style/Theme.UnboltDev">
+        <activity
+            android:name=".MainActivity"
+            android:launchMode="singleTop"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+                    <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+        <!-- One FileProvider only: the authority is unique, a second declaration of
+             the same name is an install-time landmine (removed 2026-12-07). -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    
+    <!-- Multi-app eventing: no-throw listener for com.polyqon.app.action.* -->
+    <receiver android:name=".SuiteEventReceiver" android:exported="true" android:permission="com.polyqon.app.permission.THEME">
+        <intent-filter>
+            <action android:name="com.polyqon.app.action.THEME_CHANGED" />
+            <action android:name="com.polyqon.app.action.PACK_APPLIED" />
+            <action android:name="com.polyqon.app.action.PACK_REMOVED" />
+            <action android:name="com.polyqon.app.action.THEME_RESET" />
+            <action android:name="com.unbolt.unpaq.action.PACK_INSTALLED" />
+        </intent-filter>
+    </receiver>
+
+        <receiver
+            android:name=".UnboltWidget2x1"
+            android:label="Unbolt Pill (2×1)"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/unbolt_widget_2x1" />
+        </receiver>
+
+        <receiver
+            android:name=".UnboltWidget2x2"
+            android:label="Unbolt Square (2×2)"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/unbolt_widget_2x2" />
+        </receiver>
+
+        <receiver
+            android:name=".UnboltWidget4x1"
+            android:label="Unbolt Strip (4×1)"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/unbolt_widget_4x1" />
+        </receiver>
+
+        <receiver
+            android:name=".UnboltWidget4x2"
+            android:label="Unbolt Card (4×2)"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/unbolt_widget_4x2" />
+        </receiver>
+
+        <receiver
+            android:name=".UnboltWidget4x3"
+            android:label="Unbolt Dashboard (4×3)"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/unbolt_widget_4x3" />
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,24 @@
+{
+  "object": "polyqon.app.card",
+  "props": {
+    "fill": "@surface",
+    "corner": 24,
+    "borderColor": "@primary",
+    "borderAlpha": 0.28,
+    "borderWidth": 1,
+    "padding": 16,
+    "gap": 10,
+    "iconSize": 36,
+    "labelAlign": "start",
+    "order": ["icon", "title", "value", "meta", "action"],
+    "gradient": {
+      "stops": [
+        { "color": "#131A2CFF", "position": 0.0 },
+        { "color": "#1A2438E6", "position": 0.55 },
+        { "color": "#6F8CFF40", "position": 1.0 }
+      ]
+    },
+    "gradientAngle": 135,
+    "animate": "spring"
+  }
+}

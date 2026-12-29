@@ -1,0 +1,18 @@
+{
+  "schema": "unbolt-apk-signers/1",
+  "note": "SHA-256 of the signing certificate for each first-party package. Used to pin the signer on fresh installs (updates already compare against the installed signer). Third-party APKs are listed separately.",
+  "packages": {
+    "com.unbolt.hub": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.unbolt.home": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.unbolt.manager": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.polyqon.app": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.polyqon.xposed": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.unbolt.dev": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.unbolt.unpaq": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+    "com.unbolt.stemcell": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+  },
+  "third_party": {
+    "com.offsec.nethunter": "3f86ec21589db48a5fe01342af99e61afeb21b9eb1a0608057f5cc3c2d865445",
+    "com.offsec.nhterm": "8a42773222321ec8f35f70a4928b393f05b3986e9654f1dd7216fb649f805ea1"
+  }
+}

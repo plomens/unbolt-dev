@@ -1,0 +1,14 @@
+{
+  "object": "polyqon.app.chip",
+  "props": {
+    "fill": "@surface_alt",
+    "corner": 24,
+    "borderColor": "@secondary",
+    "borderAlpha": 0.6,
+    "borderWidth": 2,
+    "padding": 10,
+    "font": "display",
+    "fontSize": 13,
+    "fontWeight": 800
+  }
+}

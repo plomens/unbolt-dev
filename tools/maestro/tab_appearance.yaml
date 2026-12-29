@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Appearance moved under More: More is a two-page tab now.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Suite Icon Designer"
+    timeout: 15000
+- runFlow:
+    when:
+      visible: "Skip"
+    commands:
+      - tapOn: "Skip"
+- tapOn:
+    text: "More"
+    retryTapIfNoChange: true
+- tapOn:
+    text: "Appearance"
+    retryTapIfNoChange: true
+- assertVisible: "Suite palette"

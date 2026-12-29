@@ -1,0 +1,8 @@
+{
+  "object": "home.appicon",
+  "props": {
+    "shape": "squircle",
+    "corner": 18,
+    "tint": "@primary"
+  }
+}

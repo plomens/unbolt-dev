@@ -1,0 +1,39 @@
+{
+  "schema": "ubpack/1",
+  "id": "com.unbolt.pack.retro-sunset",
+  "name": "Retro Sunset",
+  "version": "1.0.0",
+  "author": "Unbolt Inc.",
+  "description": "Eighties sunset: four-stop magenta-to-amber washes, 28 dp soft corners, display-weight type, big icons and the value above the title.",
+  "license": "GPL-3.0-or-later",
+  "created": "2026-11-30T00:00:00Z",
+  "mode": "dark",
+  "hosts": [
+    {
+      "id": "polyqon-app"
+    },
+    {
+      "id": "polyqon-module"
+    },
+    {
+      "id": "unbolt-hub"
+    }
+  ],
+  "objects": [
+    "polyqon.app.card",
+    "polyqon.sysui.statusbar.clock",
+    "polyqon.app.dock",
+    "polyqon.app.chip"
+  ],
+  "assets": {
+    "files": []
+  },
+  "tags": [
+    "retro",
+    "warm",
+    "gradient",
+    "bold"
+  ],
+  "homepage": "https://www.getyahrootback.com/design-packs/",
+  "preview": "preview.png"
+}

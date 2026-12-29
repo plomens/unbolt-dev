@@ -1,0 +1,23 @@
+{
+  "object": "polyqon.app.toggle",
+  "props": {
+    "fill": "@surface_alt",
+    "tint": "@primary",
+    "trackHeight": 8,
+    "thumbSize": 20,
+    "animate": "spring",
+    "gradient": {
+      "stops": [
+        {
+          "color": "#A78BFA",
+          "position": 0.0
+        },
+        {
+          "color": "#6EE7D6",
+          "position": 1.0
+        }
+      ]
+    },
+    "gradientAngle": 90
+  }
+}

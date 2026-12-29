@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Reports moved under More and carries the prompt composer hand-off.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Suite Icon Designer"
+    timeout: 15000
+- runFlow:
+    when:
+      visible: "Skip"
+    commands:
+      - tapOn: "Skip"
+- tapOn:
+    text: "More"
+    retryTapIfNoChange: true
+- tapOn:
+    text: "Reports"
+    retryTapIfNoChange: true
+- assertVisible: "Send a bug report"
+- assertVisible: "Copy prompt"

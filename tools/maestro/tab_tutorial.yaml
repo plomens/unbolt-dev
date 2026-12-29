@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# The first-run tour is shown once on install, then only from More → Tutorial
+#.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Suite Icon Designer"
+    timeout: 15000
+- runFlow:
+    when:
+      visible: "Skip"
+    commands:
+      - tapOn: "Skip"
+- tapOn:
+    text: "More"
+    retryTapIfNoChange: true
+- tapOn:
+    text: "Tutorial"
+    retryTapIfNoChange: true
+- assertVisible: "Show the tour again"
+- tapOn: "Show the tour again"
+- assertVisible: "Start building|Next"

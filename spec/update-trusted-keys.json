@@ -1,0 +1,6 @@
+{
+  "schema": "unbolt-update-trusted-keys/1",
+  "keys": {
+    "unbolt-update-2026-12-primary": "untrusted comment: minisign public key AB74A384AC1C4BF5\nRWT1SxyshKN0qz02aLCLxrJlco7dl8N9o9Pl89ydiBJ9bbhQXEkfnT4b"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 3,
+  "ecosystemApi": 1,
+  "channel": "stable",
+  "channels": [
+    "stable"
+  ],
+  "updated": "2026-12-03T00:00:00Z",
+  "manifestSignature": "REPLACE_WITH_BASE64_SIGNATURE",
+  "manifestSigKeyId": "REPLACE_WITH_KEY_ID",
+  "manifestSignatureAlg": "ed25519",
+  "tools": {
+    "example-tool": {
+      "version": "1.2.3",
+      "notes": "Example release entry showing optional signature fields.",
+      "desktopVersion": "1.2.3",
+      "deb": "/downloads/example-tool_1.2.3_all.deb",
+      "debSize": 123456,
+      "debSha256": "REPLACE_WITH_SHA256_HEX",
+      "debSignature": "REPLACE_WITH_BASE64_SIGNATURE",
+      "debSigKeyId": "REPLACE_WITH_KEY_ID",
+      "debSignatureAlg": "ed25519",
+      "exe": "/downloads/ExampleTool-setup.exe",
+      "exeSize": 234567,
+      "exeSha256": "REPLACE_WITH_SHA256_HEX",
+      "exeSignature": "REPLACE_WITH_BASE64_SIGNATURE",
+      "exeSigKeyId": "REPLACE_WITH_KEY_ID",
+      "exeSignatureAlg": "ed25519"
+    }
+  }
+}

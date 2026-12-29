@@ -1,0 +1,27 @@
+{
+  "object": "polyqon.app.dock",
+  "props": {
+    "fill": "@bg_alt",
+    "corner": 10,
+    "borderColor": "@primary",
+    "borderAlpha": 0.85,
+    "borderWidth": 2,
+    "shadow": 0,
+    "padding": 10,
+    "iconSize": 30,
+    "gradient": {
+      "stops": [
+        {
+          "color": "#080D18F2",
+          "position": 0.0
+        },
+        {
+          "color": "#00E5FF22",
+          "position": 1.0
+        }
+      ]
+    },
+    "gradientAngle": 90,
+    "animate": "spring"
+  }
+}

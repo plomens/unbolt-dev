@@ -1,0 +1,10 @@
+{
+  "object": "polyqon.sysui.statusbar.clock",
+  "props": {
+    "font": "serif",
+    "fontSize": 16,
+    "fontWeight": 400,
+    "letterSpacing": 1.2,
+    "tint": "@text"
+  }
+}

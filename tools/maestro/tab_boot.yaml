@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Boot destination: the QMG designer. Anchors are the card heading and the encoder
+# button, so a build that loses the tab or ships without the native encoder fails here
+# instead of looking fine on the dock.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Icons"
+    timeout: 15000
+- tapOn: "Boot"
+- extendedWaitUntil:
+    visible: "Design it, or bring your own"
+    timeout: 15000
+- assertVisible: "BOOT ANIMATION STUDIO"
+- assertVisible: "Studio"
+- assertVisible: "Video / GIF"
+# a preset renders on the canvas without a clip being chosen
+- assertVisible: "Unbolt bolt"
+- scrollUntilVisible:
+    element:
+      text: "Encode QMG pack"
+    direction: DOWN
+    timeout: 15000
+- assertVisible: "Encode QMG pack"

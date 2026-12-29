@@ -1,0 +1,19 @@
+{
+  "object": "hub.tool_card",
+  "props": {
+    "fill": "@surface",
+    "corner": 12,
+    "borderColor": "@line",
+    "borderAlpha": 0.3,
+    "borderWidth": 1,
+    "padding": 20,
+    "gap": 18,
+    "iconSize": 32,
+    "order": [
+      "title",
+      "meta",
+      "icon",
+      "chevron"
+    ]
+  }
+}

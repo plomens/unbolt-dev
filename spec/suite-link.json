@@ -1,0 +1,198 @@
+{
+  "schema": "suite-link/2",
+  "note": "One shared constant source for inter-app connectivity. Every app reads these exact values; do not hardcode divergent strings.",
+  "sharedCert": {
+    "subjectDN": "CN=PolyQon",
+    "note": "all five suite apps share one signing certificate"
+  },
+  "packages": {
+    "polyqonApp": "com.polyqon.app",
+    "polyqonXposed": "com.polyqon.xposed",
+    "unboltDev": "com.unbolt.dev",
+    "unboltHub": "com.unbolt.hub",
+    "unboltManager": "com.unbolt.manager",
+    "unboltHome": "com.unbolt.home",
+    "kustomWidget": "org.kustom.widget",
+    "termux": "com.termux"
+  },
+  "polyqonThemeProvider": {
+    "authority": "com.polyqon.app.theme",
+    "uriTheme": "content://com.polyqon.app.theme/theme",
+    "uriRoot": "content://com.polyqon.app.theme",
+    "validPaths": [
+      "",
+      "/theme"
+    ],
+    "permission": "com.polyqon.app.permission.THEME",
+    "protectionLevel": "signature",
+    "readOnly": true,
+    "emptyWhenVersionLE": 0,
+    "callerCheck": "callerIsFamily",
+    "callerAlsoSelf": true,
+    "columns": [
+      "version",
+      "seed",
+      "primary",
+      "secondary",
+      "tertiary",
+      "neutral",
+      "neutral_variant",
+      "background",
+      "surface",
+      "on_surface",
+      "icon_shape",
+      "font_family",
+      "source",
+      "updated_at"
+    ],
+    "accentColumn": "primary",
+    "accentType": "int-packed-android-color",
+    "versionKey": "version",
+    "actionThemeChanged": "com.polyqon.app.action.THEME_CHANGED",
+    "notifyChangeUri": "content://com.polyqon.app.theme/theme"
+  },
+  "packs": {
+    "schema": "ubpack/1",
+    "catalogueSchema": "ubpack-catalogue/1",
+    "installAction": "android.intent.action.VIEW",
+    "packMime": "application/zip",
+    "maxPackBytes": 16777216,
+    "designDir": "design",
+    "activeFile": "active.ubpack",
+    "devmodeFlag": "devmode.on",
+    "activePathTemplate": "<filesDir>/design/active.ubpack",
+    "actionPackApplied": "com.polyqon.app.action.PACK_APPLIED",
+    "actionPackRemoved": "com.polyqon.app.action.PACK_REMOVED",
+    "actionThemeReset": "com.polyqon.app.action.THEME_RESET",
+    "signatureFile": "signature.json",
+    "signatureAlg": "ecdsa-p256-sha256",
+    "trustedKeys": "spec/community-keys.json",
+    "legacyUthemeSchema": "unbolt-suite-bundle-v1",
+    "canonicalFormat": "ubpack/1",
+    "receiverNote": "ACTION_VIEW activities, not broadcast receivers; Dev (com.unbolt.dev) is NOT a host; Home receiver is com.unbolt.home.design.PackImportActivity in AndroidManifest-common.xml",
+    "atomicity": "temp incoming.ubpack.tmp + fsync + delete(active) then renameTo; NOT atomic-replace; no lock; no version check",
+    "actionPackInstalled": "com.unbolt.unpaq.action.PACK_INSTALLED",
+    "hostApplyReceiptAction": "com.polyqon.app.action.PACK_APPLIED",
+    "receivers": [
+      "com.polyqon.app.PackImportActivity",
+      "com.unbolt.hub.PackImportActivity",
+      "com.unbolt.manager.PackImportActivity",
+      "com.unbolt.home.design.PackImportActivity"
+    ]
+  },
+  "rootSharedFiles": {
+    "polyqonXposedConf": "/data/local/tmp/polyqon-xposed.conf",
+    "polyqonTmpPrefix": "/data/local/tmp/polyqon-",
+    "polyqonPanic": "/data/local/tmp/polyqon-reset.sh",
+    "polyqonDataDir": "/data/adb/polyqon",
+    "polyqonPending": "/data/adb/polyqon/PENDING",
+    "modulesDir": "/data/adb/modules",
+    "polyqonModulePrefix": "polyqon",
+    "polyqonThemeDir": "/data/local/tmp/polyqon-theme",
+    "unboltSuiteBundles": "Download/UnboltSuiteBundles",
+    "kwgtPackage": ".kwgt"
+  },
+  "permissions": {
+    "polyqonTheme": "com.polyqon.app.permission.THEME",
+    "polyqonXposedConfig": "com.polyqon.xposed.permission.CONFIG",
+    "termuxRunCommand": "com.termux.permission.RUN_COMMAND",
+    "appPackReceiver": "none \u2014 signature-cert + ACTION_VIEW"
+  },
+  "suiteLinkState": [
+    "CONNECTED",
+    "NOT_INSTALLED",
+    "PERMISSION_DENIED",
+    "VERSION_ZERO",
+    "ERROR",
+    "UNKNOWN"
+  ],
+  "contractVersion": 2,
+  "contractMinVersion": 1,
+  "contractNote": "contractVersion is negotiated by apps; receivers must ignore unknown optional fields and reject incompatible major behavior explicitly.",
+  "capabilities": {
+    "eventReceipts": true,
+    "explicitBroadcastTargets": true,
+    "packSignatures": true,
+    "packCatalogueEnvelope": true,
+    "hostApplyReceipt": true
+  },
+  "events": {
+    "schema": "suite-event/1",
+    "requiredExtras": [
+      "source",
+      "event_id",
+      "contractVersion"
+    ],
+    "optionalExtras": [
+      "pack_id",
+      "host",
+      "result",
+      "message",
+      "ts"
+    ],
+    "receipt": {
+      "prefsName": "suite_receipts",
+      "keys": [
+        "last_event_id",
+        "last_event_action",
+        "last_pack_installed_id",
+        "last_pack_installed_host",
+        "last_pack_installed_at",
+        "last_pack_applied_id",
+        "last_pack_applied_host",
+        "last_pack_applied_at"
+      ]
+    },
+    "actions": {
+      "THEME_CHANGED": "com.polyqon.app.action.THEME_CHANGED",
+      "PACK_APPLIED": "com.polyqon.app.action.PACK_APPLIED",
+      "PACK_REMOVED": "com.polyqon.app.action.PACK_REMOVED",
+      "THEME_RESET": "com.polyqon.app.action.THEME_RESET",
+      "PACK_INSTALLED": "com.unbolt.unpaq.action.PACK_INSTALLED"
+    },
+    "delivery": {
+      "android8Plus": "explicit setPackage or explicit component; do not rely on implicit custom manifest broadcasts",
+      "idempotent": true
+    }
+  },
+  "receivers": {
+    "broadcast": [
+      {
+        "pkg": "com.unbolt.dev",
+        "class": "com.unbolt.dev.SuiteEventReceiver",
+        "permission": "com.polyqon.app.permission.THEME"
+      },
+      {
+        "pkg": "com.unbolt.hub",
+        "class": "com.unbolt.hub.SuiteEventReceiver",
+        "permission": "com.polyqon.app.permission.THEME"
+      },
+      {
+        "pkg": "com.unbolt.manager",
+        "class": "com.unbolt.manager.SuiteEventReceiver",
+        "permission": "com.polyqon.app.permission.THEME"
+      },
+      {
+        "pkg": "com.polyqon.app",
+        "class": "com.polyqon.app.SuiteEventReceiver",
+        "permission": "com.polyqon.app.permission.THEME"
+      },
+      {
+        "pkg": "com.unbolt.home",
+        "class": "com.unbolt.home.SuiteEventReceiver",
+        "permission": "com.polyqon.app.permission.THEME"
+      }
+    ],
+    "packImport": [
+      "com.polyqon.app.PackImportActivity",
+      "com.unbolt.hub.PackImportActivity",
+      "com.unbolt.manager.PackImportActivity",
+      "com.unbolt.home.design.PackImportActivity"
+    ]
+  },
+  "knownContractVersions": [
+    0,
+    1,
+    2
+  ]
+}

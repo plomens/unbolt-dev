@@ -1,0 +1,27 @@
+{
+  "object": "manager.screen_card",
+  "props": {
+    "fill": "@surface",
+    "gradient": {
+      "stops": [
+        {
+          "color": "#FF7A3D20",
+          "position": 0.0
+        },
+        {
+          "color": "#FFC24D18",
+          "position": 1.0
+        }
+      ]
+    },
+    "corner": 18,
+    "borderColor": "@primary",
+    "borderAlpha": 0.85,
+    "borderWidth": 1.5,
+    "shadow": 4,
+    "padding": 16,
+    "gap": 10,
+    "font": "rounded",
+    "fontSize": 14
+  }
+}

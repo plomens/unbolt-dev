@@ -1,0 +1,43 @@
+{
+  "schema": "ubpack/1",
+  "id": "com.unbolt.pack.neon-wire",
+  "name": "Neon Wire",
+  "version": "1.0.0",
+  "author": "Unbolt Inc.",
+  "description": "Electric hairlines and hard geometry: 8 dp corners, 2 px luminous borders, wide-tracked monospace clock and reordered card slots.",
+  "license": "GPL-3.0-or-later",
+  "created": "2026-11-30T00:00:00Z",
+  "mode": "dark",
+  "hosts": [
+    {
+      "id": "polyqon-app"
+    },
+    {
+      "id": "polyqon-module"
+    },
+    {
+      "id": "unbolt-hub"
+    },
+    {
+      "id": "unbolt-manager"
+    }
+  ],
+  "objects": [
+    "polyqon.app.card",
+    "polyqon.sysui.statusbar.clock",
+    "polyqon.app.dock",
+    "polyqon.app.toggle",
+    "hub.tool_card"
+  ],
+  "assets": {
+    "files": []
+  },
+  "tags": [
+    "neon",
+    "sharp",
+    "cyan",
+    "magenta"
+  ],
+  "homepage": "https://www.getyahrootback.com/design-packs/",
+  "preview": "preview.png"
+}

@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Studio (default) destination. Anchors: the screen title and the studio card.
+appId: com.unbolt.dev
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Suite Icon Designer"
+    timeout: 15000
+- runFlow:
+    when:
+      visible: "Skip"
+    commands:
+      - tapOn: "Skip"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible: "Unbolt Dev"
+    timeout: 10000

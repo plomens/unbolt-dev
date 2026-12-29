@@ -1,0 +1,28 @@
+{
+  "object": "polyqon.app.card",
+  "props": {
+    "fill": "@surface",
+    "gradient": {
+      "stops": [
+        {
+          "color": "#FF7A3D22",
+          "position": 0.0
+        },
+        {
+          "color": "#FF3D6E18",
+          "position": 1.0
+        }
+      ]
+    },
+    "gradientAngle": 160,
+    "corner": 18,
+    "borderColor": "@primary",
+    "borderAlpha": 0.9,
+    "borderWidth": 1.5,
+    "shadow": 6,
+    "padding": 16,
+    "gap": 12,
+    "iconSize": 30,
+    "animate": "spring"
+  }
+}

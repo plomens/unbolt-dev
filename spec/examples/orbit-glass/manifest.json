@@ -1,0 +1,22 @@
+{
+  "schema": "ubpack/1",
+  "id": "com.unbolt.pack.orbit-glass",
+  "name": "Orbit Glass",
+  "version": "1.0.0",
+  "author": "Unbolt Inc.",
+  "description": "Reference pack for schema 1: orbit-coloured glass cards and a gradient status-bar clock. Ships as the hand-written sample the validator must always accept.",
+  "license": "GPL-3.0-or-later",
+  "created": "2026-11-29T00:00:00Z",
+  "mode": "dark",
+  "hosts": [
+    { "id": "polyqon-app" },
+    { "id": "polyqon-module", "minHost": "0.9.78" }
+  ],
+  "objects": [
+    "polyqon.app.card",
+    "polyqon.sysui.statusbar.clock"
+  ],
+  "assets": { "files": [] },
+  "tags": ["reference", "orbit"],
+  "homepage": "https://www.getyahrootback.com/design"
+}

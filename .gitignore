@@ -1,0 +1,9 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+
+# signing material never ships
+keystore.properties
+*.jks
+*.keystore

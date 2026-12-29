@@ -1,0 +1,24 @@
+{
+  "object": "polyqon.app.tabbar",
+  "props": {
+    "fill": "@bg_alt",
+    "corner": 12,
+    "borderColor": "@line",
+    "borderAlpha": 0.3,
+    "borderWidth": 1,
+    "padding": 12,
+    "animate": "none",
+    "gradient": {
+      "stops": [
+        {
+          "color": "#0C0E11FF",
+          "position": 0.0
+        },
+        {
+          "color": "#101216FF",
+          "position": 1.0
+        }
+      ]
+    }
+  }
+}

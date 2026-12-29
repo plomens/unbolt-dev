@@ -1,0 +1,13 @@
+{
+  "object": "manager.action_tile",
+  "props": {
+    "fill": "@surface_alt",
+    "corner": 12,
+    "borderColor": "@secondary",
+    "borderAlpha": 0.8,
+    "borderWidth": 1.2,
+    "padding": 12,
+    "iconSize": 24,
+    "fontSize": 13
+  }
+}

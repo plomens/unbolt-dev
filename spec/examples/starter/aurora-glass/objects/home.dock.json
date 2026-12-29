@@ -1,0 +1,26 @@
+{
+  "object": "home.dock",
+  "props": {
+    "fill": "@surface",
+    "fillAlpha": 0.4,
+    "corner": 32,
+    "borderColor": "@secondary",
+    "borderAlpha": 0.45,
+    "borderWidth": 1,
+    "blur": 28,
+    "padding": 16,
+    "iconSize": 42,
+    "gradient": {
+      "stops": [
+        {
+          "color": "#6EE7D622",
+          "position": 0.0
+        },
+        {
+          "color": "#A78BFA33",
+          "position": 1.0
+        }
+      ]
+    }
+  }
+}

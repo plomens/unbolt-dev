@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+<resources>
+    <!-- The launcher label used to be a literal in AndroidManifest.xml; the family
+         splash reads R.string.app_name and renders the wordmark from it. -->
+    <string name="app_name">Unbolt Dev</string>
+</resources>
